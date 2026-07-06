@@ -42,7 +42,7 @@ Super Robot Taisen Alpha Gaiden
 
 게임ID : SLPS_035.77
 
-              프리미엄 버전 
+         프리미엄 버전 
 
  
 
